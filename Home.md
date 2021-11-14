@@ -1,0 +1,1 @@
+Use axios in a rxjs way. use Observable instead of Promise.This API of axios-for-observable is same as API of axios.
